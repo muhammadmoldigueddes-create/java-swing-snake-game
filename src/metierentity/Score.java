@@ -4,6 +4,9 @@ public class Score {
     private int id;
     private int points;
     private String playerName;
+    public Score() {
+    }
+
     public Score(int id, int points, String playerName) {
         this.id = id;
         this.points = points;
