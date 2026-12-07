@@ -1,0 +1,33 @@
+# Compiled class files
+*.class
+
+# Eclipse files
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IntelliJ files
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code files
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Build files
+bin/
+target/
+*.jar
+*.war
+
+# Misc
+*.log
+.gradle/
